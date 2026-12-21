@@ -3,7 +3,7 @@
 FastAPI와 PostgreSQL(Neon)을 연동하여 제작하고 Vercel로 배포한 웹 애플리케이션입니다.
 
 ## 🔗 배포 링크
-- [웹사이트 바로가기]([https://pre-course-ai.vercel.app/])
+- [웹사이트 바로가기](https://pre-course-ai.vercel.app/)
 
 ## 🛠 사용 기술
 - **Backend:** Python, FastAPI, Uvicorn
