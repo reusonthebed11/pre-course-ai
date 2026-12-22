@@ -344,9 +344,12 @@ def signup_page(request: Request):
             <input type="password" name="password" placeholder="비밀번호" required>
             <button type="submit">가입하고 인증 메일 받기</button>
         </form>
+        <p class="auth-links">
+            <a href="/find-id">아이디 찾기</a> |
+            <a href="/forgot-password">비밀번호 재설정</a>
+        </p>
     """
     return render_page("회원가입", content, user=user)
-
 
 # 2. 회원가입 처리 (중복 체크 + 계정 생성 + 자동 로그인 + 인증 메일 발송)
 @app.post("/signup", response_class=HTMLResponse)
